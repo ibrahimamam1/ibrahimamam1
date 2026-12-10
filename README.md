@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ibrahimamam1(rgb)
 - i think compilers are really cool.
 - i like solving games using reinforcement learning and making systems run fast.
-- 📫 You can reach me at ibrahimamam42@gmail.com
+- 📫 You can reach me at ibrahimamamoudou42@gmail.com
 
 # Projects
 
@@ -18,6 +18,8 @@
 - [scratch learn](https://github.com/ibrahimamam1/scratch_learn): An implementation of common machine learning algorithms from scratch
 - [scratchRL](https://github.com/ibrahimamam1/scratchRL): Collection of RL environments and Algorithms
 
-## General
+## Web And Desktop
+- [DigiBank](https://github.com/ibrahimamam1/DigiBank): Online banking core & real-time fraud detection platform
+- [DocuSearch](https://github.com/ibrahimamam1/Docu-Search): Document intelligence & hybrid search workspace
 - [TermiNet](https://github.com/ibrahimamam1/termiNet) : A reddit inspired networking app written in c++ and Qt.
 - [Chronicles Of Ranoa](https://github.com/ibrahimamam1/ChroniclesOf-Ranoa): A 2D RPG game written in Java.
